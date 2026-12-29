@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.80"
+        android:scaleY="0.80">
+        <!-- Outer crisp white ledger card -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M36,28 L64,28 L80,44 L80,74 C80,78.4 76.4,82 72,82 L36,82 C31.6,82 28,78.4 28,74 L28,36 C28,31.6 31.6,28 36,28 Z" />
+        <!-- Folded corner (subtle kite / page accent) -->
+        <path
+            android:fillColor="#A8C7FA"
+            android:pathData="M64,28 L64,38 C64,41.3 66.7,44 70,44 L80,44 Z" />
+        <!-- Two clean ledger bar lines + balance dot -->
+        <path
+            android:fillColor="#0B57D0"
+            android:pathData="M39,52 L65,52 C66.7,52 68,53.3 68,55 C68,56.7 66.7,58 65,58 L39,58 C37.3,58 36,56.7 36,55 C36,53.3 37.3,52 39,52 Z" />
+        <path
+            android:fillColor="#4C8DF6"
+            android:pathData="M39,65 L56,65 C57.7,65 59,66.3 59,68 C59,69.7 57.7,71 56,71 L39,71 C37.3,71 36,69.7 36,68 C36,66.3 37.3,65 39,65 Z" />
+        <path
+            android:fillColor="#0B57D0"
+            android:pathData="M68,68 m-3.5,0 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0" />
+    </group>
+</vector>
